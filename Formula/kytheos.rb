@@ -1,25 +1,25 @@
 class Kytheos < Formula
   desc "Kytheos command line: run Kytheos checks from a terminal."
   homepage "https://kytheos.com"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "8834afa28860b58fc1048942960488787e5c19dede925484a27ad4e5e3ac22ad"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.3/kytheos-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "e29c87cff52013c692919f8698ce2758ece514affec21e8f7845c00a824ef89c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "b1aa7547056c7f29ec372b5a2057c24b8643b22318a6db0ed1fdd27cb57655d5"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.3/kytheos-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "e8e287f45b8335b9a109d214d56ec87bc48e3c96deec2a18040e2cb9f3921edd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "68cf1e1cce0f6ce68db800b817db72bd88d6e4eaf5ce4cef2146d5ed2e067e37"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.3/kytheos-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "41dfa6003aac315e9e9306c5f3da85e0340abb9733a024c7a663acebb459dfd0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3cd66183fc68a608a2ff06c8ea2b5ca6add960ea31ea5b4b293dc06dc60fc742"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.3/kytheos-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "75af703c0a5671645cfc557e388cac7a4359e6df12720ad813fdacf7d6be46a9"
     end
   end
   license "Apache-2.0"
