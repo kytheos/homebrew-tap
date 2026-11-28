@@ -1,39 +1,39 @@
 class Kytheos < Formula
   desc "Kytheos command line: run Kytheos checks from a terminal."
   homepage "https://kytheos.com"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.1/kytheos-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "a68bd252a0697073b74b49df58b94adf9f6b25f236970043c0ffc71718ccd065"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "8834afa28860b58fc1048942960488787e5c19dede925484a27ad4e5e3ac22ad"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.1/kytheos-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "4310e23e996d057a2be24ad5d47c0a67fd74386a7bbb597a894eff8b91bbab06"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "b1aa7547056c7f29ec372b5a2057c24b8643b22318a6db0ed1fdd27cb57655d5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.1/kytheos-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "de6b79496d17ec23b1fb79c62b9fdd89f333b88d0fdee65930030689dddd81cf"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "68cf1e1cce0f6ce68db800b817db72bd88d6e4eaf5ce4cef2146d5ed2e067e37"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kytheos/kytheos/releases/download/v0.1.1/kytheos-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0236f9f1892c3034b2ee6cb7f669bfb10a140e32a7bb22f1aa973daa2276c5dc"
+      url "https://github.com/kytheos/kytheos/releases/download/v0.1.2/kytheos-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3cd66183fc68a608a2ff06c8ea2b5ca6add960ea31ea5b4b293dc06dc60fc742"
     end
   end
   license "Apache-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
-    "aarch64-pc-windows-gnu": {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin": {},
-    "x86_64-pc-windows-gnu": {},
-    "x86_64-unknown-linux-gnu": {},
+    "aarch64-apple-darwin":              {},
+    "aarch64-pc-windows-gnu":            {},
+    "aarch64-unknown-linux-gnu":         {},
+    "x86_64-apple-darwin":               {},
+    "x86_64-pc-windows-gnu":             {},
+    "x86_64-unknown-linux-gnu":          {},
     "x86_64-unknown-linux-musl-dynamic": {},
-    "x86_64-unknown-linux-musl-static": {}
-  }
+    "x86_64-unknown-linux-musl-static":  {},
+  }.freeze
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
